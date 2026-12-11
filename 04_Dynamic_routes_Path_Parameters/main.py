@@ -31,7 +31,7 @@ app = FastAPI()
 @app.get("/users/{user_id}")
 def get_user(user_id:str):
     return {
-        "User_Id": {user_id}
+        "User_Id": user_id
     }
 
     
