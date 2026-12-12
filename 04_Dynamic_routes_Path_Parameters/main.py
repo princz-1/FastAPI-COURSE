@@ -10,7 +10,7 @@ app = FastAPI()
 #     }
 
 
-#Dynamic Routes using the Path Parameter 
+# Dynamic Routes using the Path Parameter 
 # @app.get("/users/{user_id}")
 # def get_user(user_id):
 #     return {
