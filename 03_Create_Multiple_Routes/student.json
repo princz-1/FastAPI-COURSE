@@ -1,0 +1,24 @@
+{
+    "S001":{
+        "name":"Prince",
+        "age":20,
+        "email":"prince@gmail.com",
+        "course":"Python",
+        "marks":92
+    },
+    "S002":{
+        "name":"shubh",
+        "age":22,
+        "email":"shubh@gmail.com",
+        "course":"Java",
+        "marks":90
+    },
+    "S003":{
+        "name":"Parth",
+        "age":23,
+        "email":"parth@gmail.com",
+        "course":"AI",
+        "marks":80
+    }
+    
+}

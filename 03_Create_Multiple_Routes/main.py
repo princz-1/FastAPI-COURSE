@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+import json
 
 app = FastAPI()
 
@@ -21,3 +22,13 @@ def users():
     return {
         "users":["Shubh","Parth","Heramb"]
     }
+
+
+def get_student():  # we call it helper function
+    with open("./student.json","r") as file:
+        return json.load(file)
+
+@app.get("/student")
+def get_data():
+    return get_student()
+
