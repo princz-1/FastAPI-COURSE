@@ -1,0 +1,14 @@
+{
+    "01": {
+        "Name": "Prince Panchal",
+        "Class": "8th",
+        "Subject": "English",
+        "Marks": 90
+    },
+    "02": {
+        "Name": "Prince Rajendra",
+        "Class": "10th",
+        "Subject": "English",
+        "Marks": 90
+    }
+}

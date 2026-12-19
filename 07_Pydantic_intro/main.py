@@ -79,6 +79,7 @@ class Student(BaseModel):
     marks   : int = Field(..., ge = 0, le = 100)
     email   : EmailStr
 
+
     # Custome Rule : Name must contain only letters and spaces
     @field_validator("name")
     @classmethod
@@ -145,14 +146,6 @@ with open("student.json", "r") as file:
 for student_id, info in raw.items():
     s = Student(id = student_id, **info) # (**info) -> when we need to send the data to use **info it's unpack the dictionary to object 
     print(s.id, s.name, s.grade)
-
-
-
-
-
-
-
-
 
 
 

@@ -1,0 +1,30 @@
+{
+    "S001": {
+        "name": "Prince Panchal",
+        "age": 22,
+        "course": "Ai",
+        "marks": 90,
+        "email": "Prince12@example.com"
+    },
+    "S002": {
+        "name": "shubh",
+        "age": 22,
+        "email": "shubh@gmail.com",
+        "course": "Java",
+        "marks": 90
+    },
+    "S003": {
+        "name": "Parth",
+        "age": 23,
+        "email": "parth@gmail.com",
+        "course": "AI",
+        "marks": 80
+    },
+    "S004": {
+        "name": "Ankit",
+        "age": 33,
+        "course": "Ai",
+        "marks": 90,
+        "email": "user@example.com"
+    }
+}

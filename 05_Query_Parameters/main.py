@@ -39,6 +39,9 @@ def get_items(name:str = None,price:int = 10):
 
 
 
+
+
+
 def stud():
     student_file = FilePath(__file__).with_name("student.json")
     with student_file.open("r", encoding="utf-8") as file:
